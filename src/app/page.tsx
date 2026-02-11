@@ -1,5 +1,5 @@
 import { ScrollTopFab } from "@/components/ScrollTopFab";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { MainNavbar } from "@/components/MainNavbar";
 import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 import { HeroStats } from "@/components/HeroStats";
 import {
@@ -115,70 +115,7 @@ const featureCards = [
 export default function Home() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-background-light font-display text-primary antialiased dark:bg-background-dark dark:text-white">
-      {/* Premium Navbar */}
-      <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav border-b border-gray-200 dark:border-gray-800 shadow-sm">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-20 items-center justify-between">
-            {/* Logo */}
-            <div className="flex cursor-pointer items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                <Diamond className="h-5 w-5" />
-              </div>
-              <span className="font-heading text-2xl font-bold tracking-tight text-primary">
-                GoShah
-              </span>
-            </div>
-            {/* Desktop Menu */}
-            <div className="hidden items-center space-x-8 md:flex">
-              <a
-                href="#top"
-                className="font-medium text-primary/80 transition-colors hover:text-primary"
-              >
-                Home
-              </a>
-              <a
-                href="#fleet"
-                className="font-medium text-primary/80 transition-colors hover:text-primary"
-              >
-                Our Fleet
-              </a>
-              <a
-                href="#services"
-                className="font-medium text-primary/80 transition-colors hover:text-primary"
-              >
-                Services
-              </a>
-              <a
-                href="#about"
-                className="font-medium text-primary/80 transition-colors hover:text-primary"
-              >
-                About Us
-              </a>
-            </div>
-            {/* CTA + Mobile menu */}
-            <div className="flex items-center gap-3">
-              <div className="hidden md:inline-flex">
-                <ThemeToggle />
-              </div>
-              <a
-                href="https://wa.me/917208340169"
-                className="hidden transform items-center gap-2 rounded-full bg-whatsapp px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:scale-105 hover:bg-whatsapp-dark md:flex"
-              >
-                <MessageCircle className="h-4 w-4" />
-                <span>Book Now</span>
-              </a>
-              <button className="p-2 text-primary md:hidden">
-                <span className="sr-only">Open menu</span>
-                <div className="flex h-6 w-6 flex-col justify-between">
-                  <span className="h-[2px] w-full rounded-full bg-primary" />
-                  <span className="h-[2px] w-full rounded-full bg-primary" />
-                  <span className="h-[2px] w-full rounded-full bg-primary" />
-                </div>
-              </button>
-            </div>
-          </div>
-        </div>
-      </nav>
+      <MainNavbar />
 
       <main className="pt-20">
         {/* Premium Hero */}
@@ -202,7 +139,7 @@ export default function Home() {
             <h1 className="mb-6 font-heading text-4xl font-bold leading-tight text-white drop-shadow-lg animate-fade-in-up md:text-5xl lg:text-7xl">
               Experience Luxury
               <br className="hidden md:block" /> at Every Mile
-            </h1>
+          </h1>
             <p className="mx-auto mb-10 max-w-2xl text-lg font-light text-gray-200 md:text-xl">
               Premium car rentals in Mumbai &amp; Kalyan. Transparent pricing,
               zero hidden fees, and chauffeur-driven excellence.
